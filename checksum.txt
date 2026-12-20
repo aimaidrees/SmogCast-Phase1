@@ -1,0 +1,16 @@
+member 0  sum(C_final) = 2.710908540117e+06
+member 1  sum(C_final) = 2.540034290638e+06
+member 2  sum(C_final) = 2.445748494302e+06
+member 3  sum(C_final) = 3.289376088075e+06
+member 4  sum(C_final) = 2.857405181751e+06
+member 5  sum(C_final) = 2.381764111603e+06
+member 6  sum(C_final) = 2.360146539340e+06
+member 7  sum(C_final) = 2.782915639725e+06
+member 8  sum(C_final) = 3.063184426925e+06
+member 9  sum(C_final) = 3.083767862507e+06
+member 10  sum(C_final) = 2.656028878989e+06
+member 11  sum(C_final) = 2.636623619907e+06
+member 12  sum(C_final) = 2.322438833013e+06
+member 13  sum(C_final) = 2.447348663913e+06
+member 14  sum(C_final) = 2.649608749864e+06
+member 15  sum(C_final) = 2.652465506632e+06

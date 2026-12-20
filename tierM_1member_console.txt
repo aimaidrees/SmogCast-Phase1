@@ -1,0 +1,13 @@
+SmogCast serial | tier M  grid 480x480  dx=250 m  members=1  hours=48
+dt_max=33.0882 s  steps/hour=109  dt=33.0275 s  total steps/member=5232  cell updates/member=1.205e+09
+--- timing (seconds, wall clock, std::chrono::steady_clock) ---
+input/init      :     0.0328
+source refresh  :     0.0221
+stencil steps   :     3.0003
+hourly reduce   :     0.0583
+output (I/O)    :     0.0123
+TOTAL           :     3.1307
+stencil share   :     95.84 %
+throughput      :    401.771 Mcell-updates/s (stencil only)
+checksum member 0: 4.335395337216e+07
+final domain max (member 0 control run, hour 48): see output_sample/tierM_1member/domain_summary.csv

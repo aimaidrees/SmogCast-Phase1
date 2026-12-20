@@ -1,0 +1,2 @@
+run 1 total_s=62.4469 stencil_s=61.7421
+tier L members 1 : mean=62.4469 s  min=62.4469 s  stddev=0.0000 s  (n=1)

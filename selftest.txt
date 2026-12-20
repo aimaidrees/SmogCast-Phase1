@@ -1,0 +1,11 @@
+[PASS] work table / stability dt : tier S: dt_max=145.161 s, 25 steps/h, 1200 steps/48h, 1.728e+07 updates (table: 1200, 1.7e+07)
+[PASS] work table / stability dt : tier M: dt_max=33.088 s, 109 steps/h, 5232 steps/48h, 1.205e+09 updates (table: 5232, 1.2e+09)
+[PASS] work table / stability dt : tier L: dt_max=11.250 s, 320 steps/h, 15360 steps/48h, 2.212e+10 updates (table: 15360, 2.2e+10)
+[PASS] work table / stability dt : tier XL: dt_max=4.500 s, 800 steps/h, 38400 steps/48h, 2.212e+11 updates (table: 38400, 2.2e+11)
+[PASS] uniform field invariant : max |C-77| after 500 steps = 0.000e+00
+[PASS] decay vs analytic : numerical 64.880487 vs analytic 64.920938 (rel. err 6.23e-04)
+[PASS] diffusion conserves mass : mass before 1000.000000, after 1000.000000 (rel. change 1.14e-16)
+[PASS] stability (no blow-up, no negatives) : min 3.141e-55, max 3.904 after 40 steps at |u|=|v|=3 m/s (blob still inside domain)
+[PASS] in-place update is unsafe : max |in-place - double-buffer| after ONE step = 2.062e-01 (>0 proves in-place is order-dependent)
+
+SELFTEST PASSED (0 failures)

@@ -1,0 +1,4 @@
+run 1 total_s=49.5903 stencil_s=48.1608
+run 2 total_s=48.0493 stencil_s=46.6417
+run 3 total_s=53.0892 stencil_s=51.6740
+tier M members 16 : mean=50.2429 s  min=48.0493 s  stddev=2.5826 s  (n=3)

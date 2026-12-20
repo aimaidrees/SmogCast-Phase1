@@ -1,0 +1,9 @@
+--- timing (seconds, wall clock, std::chrono::steady_clock) ---
+input/init      :     0.0022
+source refresh  :     0.0050
+stencil steps   :     0.5697
+hourly reduce   :     0.0434
+output (I/O)    :     0.0213
+TOTAL           :     0.6453
+stencil share   :     88.29 %
+throughput      :    485.294 Mcell-updates/s (stencil only)

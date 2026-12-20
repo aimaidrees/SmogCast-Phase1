@@ -1,0 +1,14 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ms/call  ms/call  name    
+ 97.69      3.39     3.39     5232     0.65     0.65  step_field(double const*, double*, double const*, int, Coef const&)
+  1.73      3.45     0.06       48     1.25     1.25  reduce_hour(Config const&, Inputs const&, std::vector<double, std::allocator<double> > const&, HourStats&)
+  0.29      3.46     0.01       79     0.13     0.13  std::vector<generate_inputs(Config const&)::Pt, std::allocator<generate_inputs(Config const&)::Pt> >::~vector()
+  0.29      3.47     0.01                             main
+  0.00      3.47     0.00   231531     0.00     0.00  selftest(Config const&)::{lambda(char const*, bool, char const*)#1}::operator()(char const*, bool, char const*) const
+  0.00      3.47     0.00      288     0.00     0.00  void std::vector<Hot, std::allocator<Hot> >::_M_realloc_insert<Hot>(__gnu_cxx::__normal_iterator<Hot*, std::vector<Hot, std::allocator<Hot> > >, Hot&&)
+  0.00      3.47     0.00       36     0.00     0.00  double std::generate_canonical<double, 53ul, std::mersenne_twister_engine<unsigned long, 32ul, 624ul, 397ul, 31ul, 2567483615ul, 11ul, 4294967295ul, 7ul, 2636928640ul, 15ul, 4022730752ul, 18ul, 1812433253ul> >(std::mersenne_twister_engine<unsigned long, 32ul, 624ul, 397ul, 31ul, 2567483615ul, 11ul, 4294967295ul, 7ul, 2636928640ul, 15ul, 4022730752ul, 18ul, 1812433253ul>&)
+  0.00      3.47     0.00        7     0.00     0.00  std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&)
+  0.00      3.47     0.00        6     0.00     0.00  void std::vector<Hot, std::allocator<Hot> >::_M_realloc_insert<Hot const&>(__gnu_cxx::__normal_iterator<Hot*, std::vector<Hot, std::allocator<Hot> > >, Hot const&)
